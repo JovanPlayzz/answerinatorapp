@@ -6,15 +6,31 @@
     <title>Answerinator PRO</title>
     
     <link rel="apple-touch-icon" href="https://i.pinimg.com/originals/1c/4b/0b/1c4b0b07f185ae358ade34c326d60445.jpg">
+    
     <meta name="apple-mobile-web-app-capable" content="yes">
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 
     <style>
-        body, html { margin: 0; padding: 0; height: 100%; overflow: hidden; background-color: #0e1117; }
-        iframe { width: 100%; height: 100%; border: none; }
+        body, html { 
+            margin: 0; 
+            padding: 0; 
+            height: 100%; 
+            width: 100%;
+            overflow: hidden; 
+            background-color: #0e1117; 
+        }
+        iframe { 
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%; 
+            height: 100%; 
+            border: none; /* REMOVES THE WHITE BORDER */
+            display: block;
+        }
     </style>
 </head>
 <body>
-    <iframe src="https://examie.streamlit.app/?embed=true&embed_options=disable_scrolling"></iframe>
+    <iframe src="https://examie.streamlit.app/?embed=true"></iframe>
 </body>
 </html>
